@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Website Template</title>
+  <!-- Simple single-file template (HTML + internal CSS). Easy to upload to GitHub Pages. -->
+  <style>
+    /* -------- Reset & base -------- */
+    :root{ --accent:#0ea5a4; --dark:#0f172a; --muted:#6b7280; }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color:var(--dark);}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;height:auto;display:block}
+
+    /* -------- Layout -------- */
+    header{background:#fff;border-bottom:1px solid #e6e9ef}
+    .container{max-width:980px;margin:0 auto;padding:20px}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:700;letter-spacing:0.4px}
+    .nav-links{display:flex;gap:14px}
+    .btn{background:var(--accent);color:white;padding:8px 14px;border-radius:8px;font-weight:600}
+
+    /* -------- Hero -------- */
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;padding:48px 0}
+    .hero-left h1{font-size:28px;line-height:1.05;margin-bottom:12px}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .cta-row{display:flex;gap:10px;flex-wrap:wrap}
+
+    /* -------- Features grid -------- */
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;padding:28px 0}
+    .card{background:#fff;border:1px solid #eef2f7;border-radius:12px;padding:18px}
+    .card h3{margin-bottom:8px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* -------- Footer -------- */
+    footer{padding:28px 0;border-top:1px solid #f0f2f6;margin-top:40px}
+
+    /* -------- Responsive nav (small screens) -------- */
+    @media(min-width:720px){
+      .hero{grid-template-columns:1fr 420px;align-items:center}
+      .hero-left h1{font-size:36px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">MySite</div>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div><a class="btn" href="#contact">Get in touch</a></div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Simple HTML + CSS template<br>— Easy to edit & upload to GitHub Pages</h1>
+        <p class="lead">Use this single-file template for a clean static site. Replace text, add images, and push to a repo to publish.</p>
+        <div class="cta-row">
+          <a class="btn" href="#features">Explore features</a>
+          <a href="#contact" style="align-self:center;padding:8px 12px;border-radius:8px;border:1px solid #e6eef2">Contact us</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div style="background:#f8fafb;border-radius:12px;padding:22px;text-align:center">
+          <img src="https://via.placeholder.com/380x220?text=Demo+Preview" alt="preview"/>
+          <p class="muted" style="margin-top:10px">Preview area — replace with your image.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 style="margin-bottom:14px">Features</h2>
+      <div class="features">
+        <div class="card">
+          <h3>One-file site</h3>
+          <p class="muted">All HTML and CSS in a single file — easy for beginners.</p>
+        </div>
+        <div class="card">
+          <h3>Responsive</h3>
+          <p class="muted">Layout adapts to mobile and desktop automatically.</p>
+        </div>
+        <div class="card">
+          <h3>Easy to customize</h3>
+          <p class="muted">Change colors, text, and images in seconds.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="padding-top:6px">
+      <h2 style="margin-bottom:10px">About</h2>
+      <p class="muted">This template is intended for learners who want a simple starting point for static websites. Use GitHub Pages to host it for free.</p>
+    </section>
+
+    <section id="contact" style="padding-top:18px">
+      <h2 style="margin-bottom:10px">Contact</h2>
+      <form style="display:grid;gap:10px;max-width:520px;margin-top:8px">
+        <input placeholder="Your name" style="padding:10px;border:1px solid #e6eef2;border-radius:8px" />
+        <input placeholder="Email" style="padding:10px;border:1px solid #e6eef2;border-radius:8px" />
+        <textarea placeholder="Message" rows="4" style="padding:10px;border:1px solid #e6eef2;border-radius:8px"></textarea>
+        <div><button type="button" class="btn">Send message</button></div>
+      </form>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <small class="muted">© MySite — Simple template</small>
+          <div class="muted">Built with ❤️ — edit this file to make it yours</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+</body>
+</html>
